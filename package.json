@@ -1,0 +1,91 @@
+{
+  "name": "valravn-theme",
+  "displayName": "Valravn Theme",
+  "description": "GrimDark dark and light themes built from the Nine Realms palette, tuned for Python, SQL, shell, Dockerfile, YAML, JSON and CSV.",
+  "version": "1.1.0",
+  "publisher": "dreknar",
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#000000",
+    "theme": "dark"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "light",
+    "grimdark",
+    "norse",
+    "nine realms"
+  ],
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "extensionKind": [
+    "ui",
+    "workspace"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Valravn Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/valravn_dark_color_theme.json"
+      },
+      {
+        "label": "Valravn Light",
+        "uiTheme": "vs",
+        "path": "./themes/valravn_light_color_theme.json"
+      }
+    ],
+    "grammars": [
+      {
+        "scopeName": "valravn.json.float",
+        "path": "./syntaxes/json_float.tmLanguage.json",
+        "injectTo": [
+          "source.json",
+          "source.json.comments",
+          "source.json.lines"
+        ]
+      },
+      {
+        "scopeName": "valravn.yaml.date",
+        "path": "./syntaxes/yaml_date.tmLanguage.json",
+        "injectTo": [
+          "source.yaml"
+        ]
+      },
+      {
+        "scopeName": "valravn.sql.values",
+        "path": "./syntaxes/sql_values.tmLanguage.json",
+        "injectTo": [
+          "source.sql"
+        ]
+      },
+      {
+        "scopeName": "valravn.shell.constant",
+        "path": "./syntaxes/shell_constant.tmLanguage.json",
+        "injectTo": [
+          "source.shell"
+        ]
+      },
+      {
+        "scopeName": "valravn.dockerfile.variable",
+        "path": "./syntaxes/dockerfile_variable.tmLanguage.json",
+        "injectTo": [
+          "source.dockerfile"
+        ]
+      },
+      {
+        "scopeName": "valravn.dockerfile.detail",
+        "path": "./syntaxes/dockerfile_detail.tmLanguage.json",
+        "injectTo": [
+          "source.dockerfile"
+        ]
+      }
+    ]
+  }
+}

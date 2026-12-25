@@ -1,0 +1,10 @@
+{
+  "scopeName": "valravn.json.float",
+  "injectionSelector": "L:source.json - string - comment",
+  "patterns": [
+    {
+      "match": "-?\\b(?:\\d+\\.\\d+(?:[eE][+-]?\\d+)?|\\d+[eE][+-]?\\d+)\\b",
+      "name": "constant.numeric.float.json"
+    }
+  ]
+}

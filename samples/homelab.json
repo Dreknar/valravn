@@ -1,0 +1,16 @@
+{
+  "cluster": "yggdrasil",
+  "replicas": 3,
+  "load_factor": 0.75,
+  "version": "0.75",
+  "is_sealed": true,
+  "fallback": null,
+  "nodes": [
+    {
+      "name": "huginn",
+      "address": "10.0.9.11",
+      "limits": { "cpu": 2.5, "memory_mb": 4096 },
+      "motd": "Welcome\tto \u16A0 Asgard\n"
+    }
+  ]
+}

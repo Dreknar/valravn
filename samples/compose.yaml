@@ -1,0 +1,22 @@
+# Homelab stack
+x-defaults: &defaults
+  restart: unless-stopped
+  logging: { driver: json-file }
+
+services:
+  raven:
+    <<: *defaults
+    image: "ghcr.io/homelab/raven:1.4"
+    replicas: 2
+    cpu_limit: 1.5
+    privileged: false
+    token: ~
+    released: 2026-12-24
+    environment:
+      LOG_LEVEL: 'debug'
+      MOTD: "line one\nline two"
+    command: |
+      exec raven --watch /var/log
+    ports:
+      - "8080:80"
+      - 9443

@@ -1,0 +1,37 @@
+{
+  "scopeName": "valravn.dockerfile.variable",
+  "injectionSelector": "L:source.dockerfile - comment - string.quoted.single",
+  "patterns": [
+    {
+      "match": "(\\$\\{)(?:([A-Z_][A-Z0-9_]*)|([A-Za-z_]\\w*))(?:(:?[-+?=])([^}]*))?(\\})",
+      "captures": {
+        "1": {
+          "name": "punctuation.section.variable.begin.dockerfile"
+        },
+        "2": {
+          "name": "constant.other.caps.dockerfile"
+        },
+        "3": {
+          "name": "variable.other.normal.dockerfile"
+        },
+        "4": {
+          "name": "keyword.operator.expansion.dockerfile"
+        },
+        "5": {
+          "name": "string.unquoted.dockerfile"
+        },
+        "6": {
+          "name": "punctuation.section.variable.end.dockerfile"
+        }
+      }
+    },
+    {
+      "match": "(\\$[A-Z_][A-Z0-9_]*)(?!\\w)",
+      "name": "constant.other.caps.dockerfile"
+    },
+    {
+      "match": "\\$[A-Za-z_]\\w*",
+      "name": "variable.other.normal.dockerfile"
+    }
+  ]
+}

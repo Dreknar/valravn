@@ -1,0 +1,10 @@
+samples/**
+scripts/**
+images/logo.svg
+docs/index.html
+docs/images/logo.png
+docs/images/window.svg
+.gitignore
+docs/fonts/**
+docs/presentation_style.*
+.github/**

@@ -1,0 +1,64 @@
+{
+  "scopeName": "valravn.shell.constant",
+  "injectionSelector": "L:source.shell - comment - string.quoted.single",
+  "patterns": [
+    {
+      "match": "(\\$)([A-Z_]*[A-Z][A-Z0-9_]*)(?!\\w)",
+      "captures": {
+        "1": {
+          "name": "punctuation.definition.variable.shell constant.other.caps.shell"
+        },
+        "2": {
+          "name": "constant.other.caps.shell"
+        }
+      }
+    },
+    {
+      "match": "(?<=\\$\\{)[#!]?[A-Z_]*[A-Z][A-Z0-9_]*(?!\\w)",
+      "name": "constant.other.caps.shell"
+    },
+    {
+      "match": "(?<=\\$\\(\\()\\s*[A-Z_]*[A-Z][A-Z0-9_]*(?!\\w)",
+      "name": "constant.other.caps.shell"
+    },
+    {
+      "begin": "(?<![\\w$.\\-/{])([A-Z_]*[A-Z][A-Z0-9_]*)(\\+?=)(?!=|\\()",
+      "end": "(?=[\\s;|&)`]|$)",
+      "beginCaptures": {
+        "1": {
+          "name": "constant.other.caps.shell"
+        },
+        "2": {
+          "name": "keyword.operator.assignment.shell"
+        }
+      },
+      "patterns": [
+        {
+          "include": "source.shell#string"
+        },
+        {
+          "include": "source.shell#variable"
+        },
+        {
+          "match": "\\d+\\.\\d+(?=[\\s;|&)]|$)",
+          "name": "constant.numeric.float.shell"
+        },
+        {
+          "match": "\\d+(?=[\\s;|&)]|$)",
+          "name": "constant.numeric.integer.shell"
+        },
+        {
+          "include": "source.shell#subshell_dollar"
+        },
+        {
+          "match": "[^\\s;|&)`$\\\"']+",
+          "name": "string.unquoted.shell"
+        }
+      ]
+    },
+    {
+      "match": "(?<![\\w.])\\d+(?=\\s*\\)\\))",
+      "name": "constant.numeric.integer.shell"
+    }
+  ]
+}

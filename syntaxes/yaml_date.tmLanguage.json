@@ -1,0 +1,10 @@
+{
+  "scopeName": "valravn.yaml.date",
+  "injectionSelector": "L:source.yaml string.unquoted.plain - entity.name.tag",
+  "patterns": [
+    {
+      "match": "(?<=\\s)\\d{4}-\\d{2}-\\d{2}(?:[Tt ]\\d{2}:\\d{2}:\\d{2}(?:\\.\\d+)?(?:Z|[+-]\\d{2}:?\\d{2})?)?(?=\\s|$|,|\\])",
+      "name": "constant.other.timestamp.yaml"
+    }
+  ]
+}

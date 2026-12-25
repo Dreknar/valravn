@@ -1,0 +1,14 @@
+{
+  "scopeName": "valravn.sql.values",
+  "injectionSelector": "L:source.sql - string - comment",
+  "patterns": [
+    {
+      "match": "(?<![\\w.])\\d+\\.\\d+(?:[eE][+-]?\\d+)?\\b",
+      "name": "constant.numeric.float.sql"
+    },
+    {
+      "match": "(?i)\\b(?:true|false|null)\\b",
+      "name": "constant.language.sql"
+    }
+  ]
+}

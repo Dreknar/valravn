@@ -1,0 +1,133 @@
+{
+  "scopeName": "valravn.dockerfile.detail",
+  "injectionSelector": "L:source.dockerfile - comment - string",
+  "patterns": [
+    {
+      "match": "(?i)^\\s*(FROM)\\s+(?:(--platform)(=)(\\S+)\\s+)?([^\\s:@$]+)(?:(:)([^\\s$@]*)(\\$\\{\\w+\\}|\\$\\w+)?([^\\s@]*))?\\s+(AS)\\s+(\\S+)",
+      "captures": {
+        "1": {
+          "name": "keyword.other.special-method.dockerfile"
+        },
+        "2": {
+          "name": "constant.other.option.dockerfile"
+        },
+        "3": {
+          "name": "keyword.operator.assignment.dockerfile"
+        },
+        "4": {
+          "name": "string.unquoted.dockerfile"
+        },
+        "5": {
+          "name": "entity.name.type.image.dockerfile"
+        },
+        "6": {
+          "name": "punctuation.separator.tag.dockerfile"
+        },
+        "7": {
+          "name": "string.unquoted.tag.dockerfile"
+        },
+        "8": {
+          "name": "constant.other.caps.dockerfile"
+        },
+        "9": {
+          "name": "string.unquoted.tag.dockerfile"
+        },
+        "10": {
+          "name": "keyword.other.special-method.dockerfile"
+        },
+        "11": {
+          "name": "entity.name.label.stage.dockerfile"
+        }
+      }
+    },
+    {
+      "match": "(?<=\\S\\s)CMD(?=\\s)",
+      "name": "keyword.other.special-method.dockerfile"
+    },
+    {
+      "match": "(?<=FROM |from )(?!--)([^\\s:@$]+)(?:(:)([^\\s@$]*))?",
+      "captures": {
+        "1": {
+          "name": "entity.name.type.image.dockerfile"
+        },
+        "2": {
+          "name": "punctuation.separator.tag.dockerfile"
+        },
+        "3": {
+          "name": "string.unquoted.tag.dockerfile"
+        }
+      }
+    },
+    {
+      "match": "(?<= AS | as |--from=)[\\w./:-]+",
+      "name": "entity.name.label.stage.dockerfile"
+    },
+    {
+      "match": "(?<=ENV |ARG |env |arg )\\s*(?:([A-Z_][A-Z0-9_]*)|([A-Za-z_][\\w.-]*))(=)?",
+      "captures": {
+        "1": {
+          "name": "constant.other.caps.dockerfile"
+        },
+        "2": {
+          "name": "variable.other.assignment.dockerfile"
+        },
+        "3": {
+          "name": "keyword.operator.assignment.dockerfile"
+        }
+      }
+    },
+    {
+      "match": "^\\s+([A-Z_][A-Z0-9_]*)(=)",
+      "captures": {
+        "1": {
+          "name": "constant.other.caps.dockerfile"
+        },
+        "2": {
+          "name": "keyword.operator.assignment.dockerfile"
+        }
+      }
+    },
+    {
+      "match": "(?<=LABEL |label )\\s*([\\w.-]+)(=)",
+      "captures": {
+        "1": {
+          "name": "entity.name.tag.label.dockerfile"
+        },
+        "2": {
+          "name": "keyword.operator.assignment.dockerfile"
+        }
+      }
+    },
+    {
+      "match": "(?<=\\s)(--?[A-Za-z][\\w-]*)(=)?",
+      "captures": {
+        "1": {
+          "name": "constant.other.option.dockerfile"
+        },
+        "2": {
+          "name": "keyword.operator.assignment.dockerfile"
+        }
+      }
+    },
+    {
+      "match": "(?<=RUN |CMD |ENTRYPOINT |&& |\\|\\| |\\| )\\s*([A-Za-z.][\\w./-]*)",
+      "captures": {
+        "1": {
+          "name": "entity.name.function.call.dockerfile"
+        }
+      }
+    },
+    {
+      "match": "(?<=[\\s=])\\d+\\.\\d+(?=[\\s,;/\\]]|$)",
+      "name": "constant.numeric.float.dockerfile"
+    },
+    {
+      "match": "(?<=[\\s=])\\d+(?::\\d+)?(?=[\\s,/]|$)",
+      "name": "constant.numeric.integer.dockerfile"
+    },
+    {
+      "match": "&&|\\|\\||[|;]|\\\\$",
+      "name": "keyword.operator.shell.dockerfile"
+    }
+  ]
+}

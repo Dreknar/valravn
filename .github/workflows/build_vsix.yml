@@ -1,0 +1,43 @@
+name: Build VSIX
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "24"
+
+      - name: Build the themes and check contrast
+        run: python3 scripts/build_theme.py
+
+      - name: Check that the committed themes are up to date
+        run: |
+          if ! git diff --exit-code -- themes; then
+            echo "::error::Run python3 scripts/build_theme.py and commit the themes directory."
+            exit 1
+          fi
+
+      - name: Package the extension
+        run: npx --yes @vscode/vsce@4.1.1 package --allow-missing-repository --no-rewrite-relative-links -o valravn_theme.vsix
+
+      - name: Upload the package
+        uses: actions/upload-artifact@v7
+        with:
+          path: valravn_theme.vsix
+          archive: false
+          if-no-files-found: error
