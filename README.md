@@ -17,6 +17,7 @@ In Danish ballads, a valravn is a supernatural raven, a knight under a curse. Th
 - **Constants stand out:** `MAX_RETRIES` and `max_retries` have different colors in Python, shell and Dockerfile.
 - **Font styles with a meaning:** bold keywords and definitions, italic arguments, bold italic modifiers, underlined links, struck-through deprecated code.
 - **Semantic highlighting** rules for Pylance and other language servers.
+- **Claude Code chat:** messages, the prompt field, code blocks and tool cards of the [Claude Code](https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code) extension follow the palette.
 - **Readable:** every syntax color has a contrast of at least 4.5:1 on the editor, the sidebar and the active line.
 - **The whole workbench:** editor, terminal, diffs, merge conflicts, debugger, tests, notebooks and chat.
 
@@ -71,7 +72,7 @@ GitHub Actions runs the same build on every push. To download the package, open 
 | `.github/workflows/build_vsix.yml` | Package build in GitHub Actions |
 | `docs/index.html` | Interactive presentation, open it in a browser |
 
-The build stops when a syntax color falls below 4.5:1.
+The build stops when a syntax or chat color falls below 4.5:1.
 
 ## License
 
