@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.3.0 - Unreleased
+
+- Valravn Dark uses one near-black navy for the editor, terminal, side bars, chat, tabs and status bar.
+- Backgrounds no longer use pure black.
+- Dividing lines and field borders are much quieter in both themes.
+- In Valravn Dark, the Claude Code chat has the same background in the side bar and in an editor tab.
+
 ## 1.2.1 - Unreleased
 
 - Images load on the extension page in VS Code: the package now points to the GitHub repository.
