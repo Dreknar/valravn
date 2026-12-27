@@ -33,7 +33,7 @@ jobs:
           fi
 
       - name: Package the extension
-        run: npx --yes @vscode/vsce@4.1.1 package --allow-missing-repository --no-rewrite-relative-links -o valravn_theme.vsix
+        run: npx --yes @vscode/vsce@4.1.1 package -o valravn_theme.vsix
 
       - name: Upload the package
         uses: actions/upload-artifact@v7

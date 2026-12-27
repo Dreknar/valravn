@@ -17,7 +17,7 @@ In Danish ballads, a valravn is a supernatural raven, a knight under a curse. Th
 - **Constants stand out:** `MAX_RETRIES` and `max_retries` have different colors in Python, shell and Dockerfile.
 - **Font styles with a meaning:** bold keywords and definitions, italic arguments, bold italic modifiers, underlined links, struck-through deprecated code.
 - **Semantic highlighting** rules for Pylance and other language servers.
-- **Claude Code chat:** messages, the prompt field, code blocks and tool cards of the [Claude Code](https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code) extension follow the palette.
+- **Claude Code chat:** the background, messages, prompt field, code blocks and tool cards of the [Claude Code](https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code) extension follow the palette, in both the classic and the new look.
 - **Readable:** every syntax color has a contrast of at least 4.5:1 on the editor, the sidebar and the active line.
 - **The whole workbench:** editor, terminal, diffs, merge conflicts, debugger, tests, notebooks and chat.
 
@@ -57,7 +57,7 @@ The theme files are generated. Edit the rules, then build:
 
 ```sh
 python3 scripts/build_theme.py
-npx @vscode/vsce package --allow-missing-repository --no-rewrite-relative-links -o valravn_theme.vsix
+npx @vscode/vsce package -o valravn_theme.vsix
 ```
 
 GitHub Actions runs the same build on every push. To download the package, open the run in the **Actions** tab and pick `valravn_theme.vsix` under **Artifacts**. The run fails when the committed theme files are out of date.

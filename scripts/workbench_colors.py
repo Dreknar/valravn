@@ -15,7 +15,9 @@ WORKBENCH_COLORS = [
      "multiDiffEditor.background peekViewEditorStickyScroll.background "
      "peekViewEditorStickyScrollGutter.background terminalStickyScroll.background "
      "editorOverviewRuler.background minimap.background editorMarkerNavigation.background"),
-    ("surface",
+    # The frame around the editor is deep blue. The new look of Claude Code derives
+    # its chat background and prompt field from sideBar.background
+    ("fjord_950|fjord_50",
      "sideBar.background sideBarTitle.background sideBarStickyScroll.background "
      "activityBar.background activityBarTop.background titleBar.activeBackground "
      "titleBar.inactiveBackground panel.background panelStickyScroll.background "
@@ -31,7 +33,7 @@ WORKBENCH_COLORS = [
      "diffEditor.unchangedRegionBackground chat.requestBackground keybindingTable.rowsBackground "
      "tree.tableOddRowsBackground"),
     ("surface_raised",
-     "sideBarSectionHeader.background panelSectionHeader.background editorWidget.background "
+     "editorWidget.background "
      "editorSuggestWidget.background editorHoverWidget.background "
      "editorHoverWidget.statusBarBackground quickInput.background quickInputTitle.background "
      "menu.background notifications.background notificationCenterHeader.background "
@@ -156,10 +158,11 @@ WORKBENCH_COLORS = [
     ("fjord_900|fjord_100",
      "input.background inlineChatInput.background agentsChatInput.background "
      "settings.textInputBackground settings.numberInputBackground "
-     "chat.requestBubbleBackground textPreformat.background"),
+     "chat.requestBubbleBackground textPreformat.background "
+     "sideBarSectionHeader.background panelSectionHeader.background"),
     ("fjord_800|fjord_200", "chat.requestBubbleHoverBackground sideBarActivityBarTop.border"),
     ("fjord_600|fjord_500", "inlineChatInput.border agentsChatInput.border"),
-    ("fjord_950|fjord_50", "textCodeBlock.background"),
+    ("background", "textCodeBlock.background"),
     ("fjord_300|fjord_700", "chat.slashCommandForeground"),
     # The main blue
     ("primary_solid",
