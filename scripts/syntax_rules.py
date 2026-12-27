@@ -1,12 +1,12 @@
 """Syntax styles and the scopes that use them.
 
 STYLES maps a style to its dark color, its light color and its font style.
-A color is a palette role or a scale step.
+A color is a role or a palette step.
 """
 
 STYLES = {
     # Plain code
-    "comment": ("iron_500", "iron_600", "italic"),
+    "comment": ("iron_400", "iron_600", "italic"),
     "docstring": ("bone_400", "bone_600", "italic"),
     "punctuation": ("iron_300", "iron_700", ""),
     "operator": ("rune_400", "rune_600", ""),
@@ -17,14 +17,14 @@ STYLES = {
     "parameter": ("bone_200", "bone_700", "italic"),
     "self": ("bone_400", "bone_600", "italic"),
     "property": ("rune_300", "rune_800", ""),
-    "module": ("verdigris_200", "verdigris_800", ""),
+    "module": ("lichen_300", "lichen_800", ""),
     "function": ("brass_400", "brass_700", ""),
     "function_definition": ("brass_400", "brass_700", "bold"),
     "function_builtin": ("brass_400", "brass_700", "italic"),
     "type": ("verdigris_400", "verdigris_600", ""),
     "type_definition": ("verdigris_400", "verdigris_600", "bold"),
     "type_builtin": ("verdigris_400", "verdigris_600", "italic"),
-    "decorator": ("rust_500", "rust_700", "italic"),
+    "decorator": ("amber_400", "amber_700", "italic"),
     # Keywords
     "keyword": ("fjord_400", "fjord_600", "bold"),
     "declaration": ("kraken_400", "kraken_600", "bold"),
@@ -35,7 +35,7 @@ STYLES = {
     "escape": ("rust_300", "rust_700", "bold"),
     "integer": ("thistle_400", "thistle_600", ""),
     "float": ("rust_400", "rust_600", ""),
-    "language_constant": ("yggdrasil_400", "yggdrasil_600", "bold italic"),
+    "language_constant": ("yggdrasil_400", "yggdrasil_700", "bold italic"),
     "date": ("rune_300", "rune_700", ""),
     # Data files
     "key": ("fjord_400", "fjord_600", ""),
@@ -47,7 +47,7 @@ STYLES = {
     "heading": ("fjord_400", "fjord_600", "bold"),
     "strong": ("text", "text", "bold"),
     "emphasis": ("text", "text", "italic"),
-    "struck": ("iron_400", "iron_700", "strikethrough"),
+    "struck": ("iron_300", "iron_700", "strikethrough"),
     "link": ("fjord_400", "fjord_600", "underline"),
     "invalid": ("blood_400", "blood_600", "underline"),
     "deprecated_code": ("blood_400", "blood_600", "strikethrough"),
@@ -62,8 +62,8 @@ STYLES = {
     "column_5": ("plague_400", "plague_600", ""),
     "column_6": ("warp_400", "warp_600", ""),
     "column_7": ("rust_400", "rust_600", ""),
-    "column_8": ("rune_300", "rune_700", ""),
-    "column_9": ("yggdrasil_400", "yggdrasil_600", ""),
+    "column_8": ("rune_200", "rune_700", ""),
+    "column_9": ("yggdrasil_400", "yggdrasil_700", ""),
     "column_10": ("bone_200", "bone_700", ""),
 }
 

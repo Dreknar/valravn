@@ -1,19 +1,44 @@
 """Workbench colors, grouped by the palette role that they use.
 
-A reference is a shade, a role, a scale step, `dark|light`, or any of them with `@` and an alpha
+A reference is a role, a scale step, `dark|light`, or any of them with `@` and an alpha
 in hex.
 """
 
-# Quiet shades between the steps of the palette: (dark, light). The dark canvas and frame are
-# equal, so the window reads as one surface. No background is pure black
-SHADES = {
-    "canvas": ("#060c16", "#ffffff"),
-    "frame": ("#060c16", "#eaeff5"),
-    "highlight": ("#0d1624", "#eaeff5"),
-    "field": ("#0d1624", "#cdd7e3"),
-    "line": ("#101a28", "#d9e1ea"),
-    "guide": ("#17212e", "#d9e1ea"),
-    "field_edge": ("#263242", "#93a3b5"),
+# Roles of this theme as palette steps: (dark, light). They win over a palette role of the same
+# name. The dark canvas and frame are equal, so the window reads as one surface. No background is
+# pure black
+ROLES = {
+    "text": ("iron_100", "black"),
+    "text_muted": ("iron_200", "iron_800"),
+    "text_subtle": ("iron_300", "iron_700"),
+    "text_disabled": ("iron_500", "iron_400"),
+    "line_number": ("iron_400", "iron_600"),
+    "canvas": ("niflheim_975", "white"),
+    "frame": ("niflheim_975", "niflheim_50"),
+    "highlight": ("niflheim_950", "fjord_50"),
+    "field": ("niflheim_950", "fjord_100"),
+    "raised": ("niflheim_950", "fjord_50"),
+    "hover": ("niflheim_900", "fjord_100"),
+    "hover_strong": ("niflheim_800", "fjord_200"),
+    "slider": ("niflheim_500", "niflheim_600"),
+    "separator": ("niflheim_800", "niflheim_200"),
+    "edge": ("niflheim_600", "niflheim_300"),
+    "grip": ("niflheim_400", "niflheim_600"),
+    "line": ("niflheim_900", "niflheim_100"),
+    "guide": ("niflheim_800", "niflheim_100"),
+    "field_edge": ("niflheim_700", "niflheim_500"),
+    "ansi_red": ("blood_400", "blood_700"),
+    "ansi_green": ("yggdrasil_400", "yggdrasil_700"),
+    "ansi_yellow": ("brass_400", "brass_700"),
+    "ansi_blue": ("fjord_400", "fjord_700"),
+    "ansi_magenta": ("warp_400", "warp_700"),
+    "ansi_cyan": ("rune_400", "rune_700"),
+    "ansi_bright_red": ("blood_300", "blood_600"),
+    "ansi_bright_green": ("yggdrasil_300", "yggdrasil_600"),
+    "ansi_bright_yellow": ("brass_300", "brass_600"),
+    "ansi_bright_blue": ("fjord_300", "fjord_600"),
+    "ansi_bright_magenta": ("warp_300", "warp_600"),
+    "ansi_bright_cyan": ("rune_300", "rune_600"),
 }
 
 WORKBENCH_COLORS = [
@@ -46,7 +71,8 @@ WORKBENCH_COLORS = [
      "notebook.outputContainerBackgroundColor multiDiffEditor.headerBackground "
      "diffEditor.unchangedRegionBackground chat.requestBackground keybindingTable.rowsBackground "
      "tree.tableOddRowsBackground"),
-    ("surface_raised",
+    # Menus, pickers, tooltips, notifications and other floating parts
+    ("raised",
      "editorWidget.background "
      "editorSuggestWidget.background editorHoverWidget.background "
      "editorHoverWidget.statusBarBackground quickInput.background quickInputTitle.background "
@@ -60,7 +86,7 @@ WORKBENCH_COLORS = [
      "agentFeedbackEditorWidget.background editorCommentsWidget.replyInputBackground "
      "listFilterWidget.background chat.avatarBackground "
      "radio.inactiveBackground commandCenter.activeBackground agentStatusIndicator.background "),
-    ("surface_hover",
+    ("hover",
      "list.hoverBackground tab.hoverBackground tab.unfocusedHoverBackground "
      "toolbar.hoverBackground modernEditorTab.hoverBackground "
      "modernEditorTab.hoverActionBackground modernTab.hoverBackground "
@@ -114,33 +140,40 @@ WORKBENCH_COLORS = [
      "editorInlayHint.parameterForeground git.blame.editorDecorationForeground "
      "gitDecoration.ignoredResourceForeground editor.foldPlaceholderForeground "
      "agentSessionReadIndicator.foreground"),
-    ("iron_500|iron_600", "editorLineNumber.foreground charts.lines"),
+    ("line_number", "editorLineNumber.foreground charts.lines"),
     ("text_disabled",
      "disabledForeground checkbox.disabled.foreground editorLineNumber.dimmedForeground "
      "debugIcon.breakpointDisabledForeground testing.iconSkipped testing.iconUnset"),
-    ("highlight|surface", "checkbox.disabled.background editorInlayHint.background "
+    ("highlight", "checkbox.disabled.background editorInlayHint.background "
      "editorInlayHint.typeBackground editorInlayHint.parameterBackground"),
     # Borders and guides
+    # Edges between parts that can be resized, clearer than the other lines
+    ("edge",
+     "surface.border modernPanel.border sideBar.border panel.border editorGroup.border "
+     "sideBySideEditor.horizontalBorder sideBySideEditor.verticalBorder terminal.border "
+     "panelSection.border agentsPanel.border agentsBottomPanel.border modernActivityBar.border "
+     "settings.sashBorder profiles.sashBorder chatManagement.sashBorder "
+     "aiCustomizationManagement.sashBorder simpleFindWidget.sashBorder"),
+    ("grip", "modernSash.gripForeground"),
     ("line",
-     "sideBar.border sideBarSectionHeader.border sideBarTitle.border activityBar.border "
-     "panel.border panelSection.border panelSectionHeader.border panelTitle.border "
-     "titleBar.border editorGroup.border editorGroupHeader.tabsBorder editorGroupHeader.border "
-     "tab.border tab.lastPinnedBorder sideBySideEditor.horizontalBorder "
-     "sideBySideEditor.verticalBorder menu.separatorBackground pickerGroup.border "
+     "sideBarSectionHeader.border sideBarTitle.border activityBar.border "
+     "panelSectionHeader.border panelTitle.border "
+     "titleBar.border editorGroupHeader.tabsBorder editorGroupHeader.border "
+     "tab.border tab.lastPinnedBorder "
      " sideBarStickyScroll.border panelStickyScroll.border "
-     "editorStickyScroll.border terminalStickyScroll.border terminal.border "
+     "editorStickyScroll.border terminalStickyScroll.border "
      "diffEditor.border editorOverviewRuler.border editorRuler.foreground textSeparator.foreground "
-     "notifications.border settings.headerBorder settings.sashBorder profiles.sashBorder "
+     "notifications.border settings.headerBorder "
      "notebook.cellBorderColor notebook.cellToolbarSeparator notebook.inactiveSelectedCellBorder "
      "notebook.outputContainerBorderColor welcomePage.tileBorder multiDiffEditor.border "
-     "surface.border modernPanel.border modernActivityBar.border agentsPanel.border "
-     "agentsCard.border agentsBottomPanel.border chat.requestBorder chat.requestCodeBorder "
-     "chat.checkpointSeparator chatManagement.sashBorder aiCustomizationManagement.sashBorder "
-     "simpleFindWidget.sashBorder tree.tableColumnsBorder interactive.inactiveCodeBorder "
+     "agentsCard.border chat.requestBorder chat.requestCodeBorder "
+     "chat.checkpointSeparator "
+     "tree.tableColumnsBorder interactive.inactiveCodeBorder "
      "commandCenter.inactiveBorder textPreformat.border diffEditor.diagonalFill "
      " terminalOverviewRuler.border editor.snippetTabstopHighlightBorder"),
     ("border",
      "checkbox.border radio.inactiveBorder settings.checkboxBorder checkbox.selectBorder"),
+    ("separator", "menu.separatorBackground pickerGroup.border"),
     ("field_edge",
      "input.border dropdown.border editorWidget.border "
      "editorHoverWidget.border editorSuggestWidget.border menu.border "
@@ -151,7 +184,7 @@ WORKBENCH_COLORS = [
      "keybindingLabel.border keybindingLabel.bottomBorder panelInput.border "
      "agentFeedbackEditorWidget.border agentFeedbackInputWidget.border "
      "button.secondaryBorder extensionButton.border "
-     "agentsNewSessionButton.border editorCommentsWidget.resolvedBorder modernSash.gripForeground"),
+     "agentsNewSessionButton.border editorCommentsWidget.resolvedBorder"),
     ("guide",
      "editorIndentGuide.background1 editorIndentGuide.background2 editorIndentGuide.background3 "
      "editorIndentGuide.background4 editorIndentGuide.background5 editorIndentGuide.background6 "
@@ -284,14 +317,14 @@ WORKBENCH_COLORS = [
      "peekViewResult.matchHighlightBackground list.filterMatchBackground "
      "debugView.valueChangedHighlight"),
     ("brass_400|brass_700", "editor.findMatchBorder terminal.findMatchBorder"),
-    ("iron_500@66|iron_600@4d", "scrollbarSlider.background notebookScrollbarSlider.background"),
-    ("iron_500@99|iron_600@80",
+    ("slider@66|slider@4d", "scrollbarSlider.background notebookScrollbarSlider.background"),
+    ("slider@99|slider@80",
      "scrollbarSlider.hoverBackground notebookScrollbarSlider.hoverBackground "
      "scrollbarSlider.activeBackground notebookScrollbarSlider.activeBackground"),
-    ("iron_500@33|iron_600@26", "minimapSlider.background"),
-    ("iron_500@4d|iron_600@40", "minimapSlider.hoverBackground minimapSlider.activeBackground"),
-    ("neutral_fill", "button.secondaryBackground"),
-    ("surface_hover", "button.secondaryHoverBackground"),
+    ("slider@33|slider@26", "minimapSlider.background"),
+    ("slider@4d|slider@40", "minimapSlider.hoverBackground minimapSlider.activeBackground"),
+    ("hover", "button.secondaryBackground"),
+    ("hover_strong", "button.secondaryHoverBackground"),
     ("text", "button.secondaryForeground"),
     # Status bar
     ("frame|fjord_700",
@@ -447,7 +480,7 @@ WORKBENCH_COLORS = [
     ("kraken_800@66|kraken_200@66",
      "merge.incomingContentBackground mergeEditor.conflict.input2.background"),
     ("iron_700@80|iron_300@99", "merge.commonHeaderBackground"),
-    ("iron_800@66|iron_200@66",
+    ("hover@66",
      "merge.commonContentBackground mergeEditor.conflictingLines.background"),
     ("verdigris_500", "editorOverviewRuler.currentContentForeground"),
     ("kraken_500", "editorOverviewRuler.incomingContentForeground"),
@@ -480,7 +513,7 @@ WORKBENCH_COLORS = [
     ("ansi_magenta", "terminal.ansiMagenta"),
     ("ansi_cyan", "terminal.ansiCyan"),
     ("ansi_white", "terminal.ansiWhite"),
-    ("ansi_bright_black", "terminal.ansiBrightBlack"),
+    ("iron_400|iron_700", "terminal.ansiBrightBlack"),
     ("ansi_bright_red", "terminal.ansiBrightRed"),
     ("ansi_bright_green", "terminal.ansiBrightGreen"),
     ("ansi_bright_yellow", "terminal.ansiBrightYellow"),

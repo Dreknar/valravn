@@ -6,13 +6,13 @@ import json
 from pathlib import Path
 
 from syntax_rules import SEMANTIC_RULES, STYLES, TOKEN_RULES
-from workbench_colors import SHADES, WORKBENCH_COLORS
+from workbench_colors import ROLES, WORKBENCH_COLORS
 
 ROOT = Path(__file__).resolve().parent.parent
 PALETTE = json.loads((ROOT / "scripts" / "nine_realms_palette.json").read_text())
 THEMES = ("dark", "light")
 MINIMUM_CONTRAST = 4.5
-TEXT_SURFACES = ("canvas", "frame", "highlight")
+TEXT_SURFACES = ("canvas", "frame", "highlight", "raised")
 CHAT_PAIRS = (
     ("foreground", "input.background"),
     ("input.placeholderForeground", "input.background"),
@@ -22,19 +22,26 @@ CHAT_PAIRS = (
     ("foreground", "textCodeBlock.background"),
     ("textLink.foreground", "sideBar.background"),
     ("sideBar.foreground", "sideBar.background"),
+    ("menu.foreground", "menu.background"),
+    ("menu.selectionForeground", "menu.selectionBackground"),
+    ("list.hoverForeground", "list.hoverBackground"),
+    ("quickInput.foreground", "quickInput.background"),
+    ("descriptionForeground", "quickInput.background"),
+    ("notifications.foreground", "notifications.background"),
+    ("button.secondaryForeground", "button.secondaryBackground"),
     ("sideBarSectionHeader.foreground", "sideBarSectionHeader.background"),
 )
 
 
 def resolve_color(reference, theme):
-    """Return a hex value for `shade`, `role`, `scale_step`, `dark|light` or `role@alpha`."""
+    """Return a hex value for `role`, `scale_step`, `dark|light` or `role@alpha`."""
     if "|" in reference:
         reference = reference.split("|")[THEMES.index(theme)]
     name, _, alpha = reference.partition("@")
     if name in STYLES:
         name = STYLES[name][THEMES.index(theme)]
-    if name in SHADES:
-        return SHADES[name][THEMES.index(theme)] + alpha
+    if name in ROLES:
+        name = ROLES[name][THEMES.index(theme)]
     color = PALETTE["themes"][theme].get(name) or PALETTE["scales"][name]
     return color + alpha
 

@@ -1,4 +1,4 @@
-/* Shared style for Nine Realms HTML presentations.
+/* Colors come from Nine Realms 1.1.0. Shared style for Nine Realms HTML presentations.
    Every color is a Nine Realms palette step. The font is Maple Mono, loaded from ./fonts.
 
    Layout      .sidebar > .brand + .menu + .sidebar_note, .topbar, .page > .hero + section, .footer
@@ -17,39 +17,39 @@
 
 :root{
   color-scheme:light dark;
-  --page:light-dark(#eaeff5,#041324);
-  --panel:light-dark(#ffffff,#0f263f);
-  --well:light-dark(#ffffff,#000000);
-  --line:light-dark(#b8c9dd,#193b5f);
-  --edge:light-dark(#606870,#848c94);
-  --ink:light-dark(#101316,#ffffff);
-  --muted:light-dark(#353a3f,#c5c8cb);
-  --link:light-dark(#25507e,#9db9d9);
-  --solid:#39699d;
-  --solid_hover:#25507e;
+  --page:light-dark(#eef1f4,#0d141d);
+  --panel:light-dark(#ffffff,#141c27);
+  --well:light-dark(#ffffff,#0d141d);
+  --line:light-dark(#b2c0d3,#42556e);
+  --edge:light-dark(#586d8a,#849ab9);
+  --ink:light-dark(#111416,#dcdee0);
+  --muted:light-dark(#3a3f45,#babfc5);
+  --link:light-dark(#31567e,#a7c2e0);
+  --solid:#456f9c;
+  --solid_hover:#31567e;
   --on_solid:#ffffff;
   --font:"Maple Mono",Consolas,monospace;
   --sidebar_width:272px;
   --topbar_height:64px;
-  --tone:light-dark(#39699d,#7da7d6);
+  --tone:light-dark(#456f9c,#8cb1dc);
 }
 /* !important: the claude.ai viewer sets an inline color-scheme on <html>, which would block the switch */
 :root[data-theme=light]{color-scheme:light !important}
 :root[data-theme=dark]{color-scheme:dark !important}
 
-.fjord{--tone:light-dark(#39699d,#7da7d6)}
-.rune{--tone:light-dark(#327083,#7aacbe)}
-.kraken{--tone:light-dark(#59629a,#969fd3)}
-.iron{--tone:light-dark(#606870,#9da4ab)}
-.bone{--tone:light-dark(#706551,#aca28f)}
-.verdigris{--tone:light-dark(#39726b,#7eaea7)}
-.yggdrasil{--tone:light-dark(#43744e,#85af8d)}
-.plague{--tone:light-dark(#646c34,#a0a978)}
-.brass{--tone:light-dark(#81611e,#bb9f6a)}
-.rust{--tone:light-dark(#94542d,#ce9473)}
-.blood{--tone:light-dark(#a34440,#de8881)}
-.thistle{--tone:light-dark(#8e506a,#c990a6)}
-.warp{--tone:light-dark(#78578b,#b396c5)}
+.fjord{--tone:light-dark(#456f9c,#8cb1dc)}
+.rune{--tone:light-dark(#407486,#89b6c6)}
+.kraken{--tone:light-dark(#5f6899,#a2abd9)}
+.iron{--tone:light-dark(#656d75,#a8afb7)}
+.bone{--tone:light-dark(#736b5b,#b5ad9e)}
+.verdigris{--tone:light-dark(#44776f,#8cb8b1)}
+.yggdrasil{--tone:light-dark(#4c7858,#92b99b)}
+.plague{--tone:light-dark(#697141,#abb388)}
+.brass{--tone:light-dark(#826831,#c3ab7c)}
+.rust{--tone:light-dark(#945b3f,#d6a086)}
+.blood{--tone:light-dark(#9f514e,#e19892)}
+.thistle{--tone:light-dark(#90586d,#d19daf)}
+.warp{--tone:light-dark(#7b5f8c,#bca3cc)}
 
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:calc(var(--topbar_height) + 24px)}

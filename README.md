@@ -12,7 +12,7 @@ In Danish ballads, a valravn is a supernatural raven, a knight under a curse. Th
 
 ## Features
 
-- **Two themes:** Valravn Dark (soft white on a near-black navy) and Valravn Light (black on white).
+- **Two themes:** Valravn Dark (soft white on a dark blue-gray) and Valravn Light (black on white).
 - **A color for every data type:** `1`, `1.0`, `"1.0"` and `True` all look different.
 - **Constants stand out:** `MAX_RETRIES` and `max_retries` have different colors in Python, shell and Dockerfile.
 - **Font styles with a meaning:** bold keywords and definitions, italic arguments, bold italic modifiers, underlined links, struck-through deprecated code.
@@ -65,8 +65,8 @@ GitHub Actions runs the same build on every push. To download the package, open 
 | Path | Contents |
 |---|---|
 | `scripts/syntax_rules.py` | Syntax styles, scopes and semantic rules |
-| `scripts/workbench_colors.py` | Interface colors, grouped by palette role, and the background shades |
-| `scripts/nine_realms_palette.json` | The Nine Realms palette |
+| `scripts/workbench_colors.py` | Interface colors and the palette steps behind each role |
+| `scripts/nine_realms_palette.json` | The Nine Realms palette, version 1.1.0 |
 | `syntaxes/` | Grammar additions |
 | `samples/` | Sample files in every tuned format |
 | `.github/workflows/build_vsix.yml` | Package build in GitHub Actions |

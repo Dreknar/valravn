@@ -1,5 +1,31 @@
 # Changelog
 
+## 1.5.0 - Unreleased
+
+- Every color of both themes comes from the Nine Realms palette 1.1.0, which is calmer and has new hues.
+- Valravn Dark sits on a dark blue-gray instead of a near-black navy.
+- Modules and decorators use the new lichen and amber hues.
+
+## 1.4.0 - Unreleased
+
+- Valravn Dark is much brighter: text, syntax colors, comments, line numbers, side bars and terminal colors.
+- Stronger edges between panels, around input fields and in indent guides.
+
+## 1.3.3 - Unreleased
+
+- Valravn Dark is easier to read: lighter comments, decorators, line numbers, file names, inactive tabs, hints and terminal colors.
+- Clearer edges between panels and around input fields.
+
+## 1.3.2 - Unreleased
+
+- Clearer edges and drag handles between the side bars, the editor and the panel.
+
+## 1.3.1 - Unreleased
+
+- Menus, the command palette, tooltips, suggestions, drop-down lists and notifications are navy instead of gray.
+- Hovered rows, secondary buttons and scroll bars follow the same navy.
+- The build checks the contrast of menus, pickers and notifications.
+
 ## 1.3.0 - Unreleased
 
 - Valravn Dark uses one near-black navy for the editor, terminal, side bars, chat, tabs and status bar.
