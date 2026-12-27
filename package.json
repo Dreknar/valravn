@@ -2,9 +2,13 @@
   "name": "valravn-theme",
   "displayName": "Valravn Theme",
   "description": "GrimDark dark and light themes built from the Nine Realms palette, tuned for Python, SQL, shell, Dockerfile, YAML, JSON and CSV.",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "publisher": "dreknar",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Dreknar/valravn.git"
+  },
   "icon": "images/icon.png",
   "galleryBanner": {
     "color": "#000000",

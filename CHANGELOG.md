@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.1 - Unreleased
+
+- Images load on the extension page in VS Code: the package now points to the GitHub repository.
+- Blue chat background and prompt field in the new look of Claude Code.
+- The side bar, activity bar, title bar, tab strip and panel use the same deep blue.
+
 ## 1.2.0 - Unreleased
 
 - Blue chat colors for the Claude Code extension: messages, prompt field, code blocks, tables, tool cards and file mentions.

@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parent.parent
 PALETTE = json.loads((ROOT / "scripts" / "nine_realms_palette.json").read_text())
 THEMES = ("dark", "light")
 MINIMUM_CONTRAST = 4.5
-TEXT_SURFACES = ("background", "surface", "line_highlight")
+TEXT_SURFACES = ("background", "fjord_950|fjord_50", "line_highlight")
 CHAT_PAIRS = (
     ("foreground", "input.background"),
     ("input.placeholderForeground", "input.background"),
@@ -21,6 +21,8 @@ CHAT_PAIRS = (
     ("textPreformat.foreground", "textPreformat.background"),
     ("foreground", "textCodeBlock.background"),
     ("textLink.foreground", "sideBar.background"),
+    ("sideBar.foreground", "sideBar.background"),
+    ("sideBarSectionHeader.foreground", "sideBarSectionHeader.background"),
 )
 
 
