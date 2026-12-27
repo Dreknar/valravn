@@ -1,11 +1,24 @@
 """Workbench colors, grouped by the palette role that they use.
 
-A reference is a role, a scale step, `dark|light`, or either with `@` and an alpha in hex.
+A reference is a shade, a role, a scale step, `dark|light`, or any of them with `@` and an alpha
+in hex.
 """
+
+# Quiet shades between the steps of the palette: (dark, light). The dark canvas and frame are
+# equal, so the window reads as one surface. No background is pure black
+SHADES = {
+    "canvas": ("#060c16", "#ffffff"),
+    "frame": ("#060c16", "#eaeff5"),
+    "highlight": ("#0d1624", "#eaeff5"),
+    "field": ("#0d1624", "#cdd7e3"),
+    "line": ("#101a28", "#d9e1ea"),
+    "guide": ("#17212e", "#d9e1ea"),
+    "field_edge": ("#263242", "#93a3b5"),
+}
 
 WORKBENCH_COLORS = [
     # Base surfaces
-    ("background",
+    ("canvas",
      "editor.background editorPane.background editorGutter.background tab.activeBackground "
      "tab.unfocusedActiveBackground breadcrumb.background terminal.background "
      "editorGroupHeader.noTabsBackground notebook.editorBackground welcomePage.background "
@@ -15,9 +28,10 @@ WORKBENCH_COLORS = [
      "multiDiffEditor.background peekViewEditorStickyScroll.background "
      "peekViewEditorStickyScrollGutter.background terminalStickyScroll.background "
      "editorOverviewRuler.background minimap.background editorMarkerNavigation.background"),
-    # The frame around the editor is deep blue. The new look of Claude Code derives
+    # The frame around the editor. The new look of Claude Code derives
     # its chat background and prompt field from sideBar.background
-    ("fjord_950|fjord_50",
+    ("frame",
+     "sideBarSectionHeader.background panelSectionHeader.background "
      "sideBar.background sideBarTitle.background sideBarStickyScroll.background "
      "activityBar.background activityBarTop.background titleBar.activeBackground "
      "titleBar.inactiveBackground panel.background panelStickyScroll.background "
@@ -104,10 +118,10 @@ WORKBENCH_COLORS = [
     ("text_disabled",
      "disabledForeground checkbox.disabled.foreground editorLineNumber.dimmedForeground "
      "debugIcon.breakpointDisabledForeground testing.iconSkipped testing.iconUnset"),
-    ("surface", "checkbox.disabled.background editorInlayHint.background "
+    ("highlight|surface", "checkbox.disabled.background editorInlayHint.background "
      "editorInlayHint.typeBackground editorInlayHint.parameterBackground"),
     # Borders and guides
-    ("border_subtle",
+    ("line",
      "sideBar.border sideBarSectionHeader.border sideBarTitle.border activityBar.border "
      "panel.border panelSection.border panelSectionHeader.border panelTitle.border "
      "titleBar.border editorGroup.border editorGroupHeader.tabsBorder editorGroupHeader.border "
@@ -126,17 +140,19 @@ WORKBENCH_COLORS = [
      "commandCenter.inactiveBorder textPreformat.border diffEditor.diagonalFill "
      " terminalOverviewRuler.border editor.snippetTabstopHighlightBorder"),
     ("border",
-     "input.border dropdown.border checkbox.border radio.inactiveBorder editorWidget.border "
+     "checkbox.border radio.inactiveBorder settings.checkboxBorder checkbox.selectBorder"),
+    ("field_edge",
+     "input.border dropdown.border editorWidget.border "
      "editorHoverWidget.border editorSuggestWidget.border menu.border "
      "notificationCenter.border notificationToast.border widget.border commandCenter.border "
-     "settings.dropdownBorder settings.dropdownListBorder settings.checkboxBorder "
+     "settings.dropdownBorder settings.dropdownListBorder "
      "settings.textInputBorder settings.numberInputBorder searchEditor.textInputBorder "
      "inlineChat.border   debugToolBar.border "
      "keybindingLabel.border keybindingLabel.bottomBorder panelInput.border "
      "agentFeedbackEditorWidget.border agentFeedbackInputWidget.border "
-     "checkbox.selectBorder button.secondaryBorder extensionButton.border "
+     "button.secondaryBorder extensionButton.border "
      "agentsNewSessionButton.border editorCommentsWidget.resolvedBorder modernSash.gripForeground"),
-    ("iron_800|iron_200",
+    ("guide",
      "editorIndentGuide.background1 editorIndentGuide.background2 editorIndentGuide.background3 "
      "editorIndentGuide.background4 editorIndentGuide.background5 editorIndentGuide.background6 "
      "tree.inactiveIndentGuidesStroke"),
@@ -155,14 +171,13 @@ WORKBENCH_COLORS = [
      "sideBarStickyScroll.shadow panelStickyScroll.shadow editorStickyScroll.shadow "
      "diffEditor.unchangedRegionShadow"),
     # Chat panels. The Claude Code extension builds its chat from these colors
-    ("fjord_900|fjord_100",
+    ("field",
      "input.background inlineChatInput.background agentsChatInput.background "
      "settings.textInputBackground settings.numberInputBackground "
-     "chat.requestBubbleBackground textPreformat.background "
-     "sideBarSectionHeader.background panelSectionHeader.background"),
+     "chat.requestBubbleBackground textPreformat.background"),
     ("fjord_800|fjord_200", "chat.requestBubbleHoverBackground sideBarActivityBarTop.border"),
     ("fjord_600|fjord_500", "inlineChatInput.border agentsChatInput.border"),
-    ("background", "textCodeBlock.background"),
+    ("canvas", "textCodeBlock.background"),
     ("fjord_300|fjord_700", "chat.slashCommandForeground"),
     # The main blue
     ("primary_solid",
@@ -228,7 +243,7 @@ WORKBENCH_COLORS = [
      "charts.yellow scmGraph.foreground2 editorOverviewRuler.findMatchForeground "
      "minimap.findMatchHighlight terminalOverviewRuler.findMatchForeground "
      "debugIcon.breakpointCurrentStackframeForeground"),
-    ("background", "editorCursor.background terminalCursor.background "
+    ("canvas", "editorCursor.background terminalCursor.background "
      "editorMultiCursor.primary.background editorMultiCursor.secondary.background "),
     ("selection",
      "editor.selectionBackground list.activeSelectionBackground selection.background "
@@ -244,11 +259,11 @@ WORKBENCH_COLORS = [
      "editor.inactiveSelectionBackground terminal.inactiveSelectionBackground "
      "notebook.selectedCellBackground notebook.focusedCellBackground "
      "settings.focusedRowBackground scmGraph.historyItemHoverDefaultLabelBackground"),
-    ("line_highlight",
+    ("highlight",
      "editor.lineHighlightBackground activityBar.activeBackground "
      "activityBarTop.activeBackground agentsGradient.tintColor"),
-    ("line_highlight@80", "editor.inactiveLineHighlightBackground"),
-    ("line_highlight@00", "editor.lineHighlightBorder"),
+    ("highlight@80", "editor.inactiveLineHighlightBackground"),
+    ("highlight@00", "editor.lineHighlightBorder"),
     # Translucent highlights inside the editor
     ("fjord_600@59|fjord_400@4d",
      "editor.selectionHighlightBackground editor.wordHighlightBackground "
@@ -279,8 +294,9 @@ WORKBENCH_COLORS = [
     ("surface_hover", "button.secondaryHoverBackground"),
     ("text", "button.secondaryForeground"),
     # Status bar
-    ("fjord_800|fjord_700",
-     "statusBar.background statusBar.noFolderBackground statusBar.border statusBar.noFolderBorder "
+    ("frame|fjord_700",
+     "statusBar.background statusBar.noFolderBackground statusBar.border statusBar.noFolderBorder"),
+    ("selection|primary_solid",
      "banner.background"),
     ("fjord_700|fjord_800",
      "statusBarItem.hoverBackground statusBarItem.activeBackground "
