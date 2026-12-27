@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.6.0 - Unreleased
+
+- Backgrounds separate the areas instead of outlines: the editor, terminal and activity bar are one step lighter than the side bars, chat and title bars.
+- The outlines around panels are gone in both themes. The drag handles stay visible.
+- Menus, pickers and tooltips are one step lighter, so they stand out from the editor.
+
 ## 1.5.0 - Unreleased
 
 - Every color of both themes comes from the Nine Realms palette 1.1.0, which is calmer and has new hues.
