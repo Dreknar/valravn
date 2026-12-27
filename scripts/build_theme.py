@@ -13,6 +13,15 @@ PALETTE = json.loads((ROOT / "scripts" / "nine_realms_palette.json").read_text()
 THEMES = ("dark", "light")
 MINIMUM_CONTRAST = 4.5
 TEXT_SURFACES = ("background", "surface", "line_highlight")
+CHAT_PAIRS = (
+    ("foreground", "input.background"),
+    ("input.placeholderForeground", "input.background"),
+    ("descriptionForeground", "input.background"),
+    ("chat.slashCommandForeground", "chat.slashCommandBackground"),
+    ("textPreformat.foreground", "textPreformat.background"),
+    ("foreground", "textCodeBlock.background"),
+    ("textLink.foreground", "sideBar.background"),
+)
 
 
 def resolve_color(reference, theme):
@@ -87,7 +96,7 @@ def get_contrast(first_color, second_color):
 
 
 def check_contrast(theme):
-    """Fail when a syntax color is hard to read on an editor surface."""
+    """Fail when a syntax or chat color is hard to read on its background."""
     checked_pairs = 0
     failures = []
     for style in STYLES:
@@ -96,6 +105,12 @@ def check_contrast(theme):
             checked_pairs += 1
             if contrast < MINIMUM_CONTRAST:
                 failures.append(f"{theme}: {style} on {surface} is {contrast:.2f}:1")
+    colors = build_workbench_colors(theme)
+    for foreground, background in CHAT_PAIRS:
+        contrast = get_contrast(colors[foreground], colors[background])
+        checked_pairs += 1
+        if contrast < MINIMUM_CONTRAST:
+            failures.append(f"{theme}: {foreground} on {background} is {contrast:.2f}:1")
     if failures:
         raise SystemExit("\n".join(failures))
     return checked_pairs

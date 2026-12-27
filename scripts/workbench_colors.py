@@ -25,7 +25,7 @@ WORKBENCH_COLORS = [
      "surface.background modernActivityBar.background modernActivityBar.inactiveBackground "
      "modernUI.shellBackground modernUI.inactiveShellBackground modernEditorTab.inactiveBackground "
      "agents.background agentsPanel.background inactiveSessionView.background "
-     "textCodeBlock.background textBlockQuote.background walkThrough.embeddedEditorBackground "
+     " textBlockQuote.background walkThrough.embeddedEditorBackground "
      "welcomePage.tileBackground notebook.cellEditorBackground "
      "notebook.outputContainerBackgroundColor multiDiffEditor.headerBackground "
      "diffEditor.unchangedRegionBackground chat.requestBackground keybindingTable.rowsBackground "
@@ -35,14 +35,14 @@ WORKBENCH_COLORS = [
      "editorSuggestWidget.background editorHoverWidget.background "
      "editorHoverWidget.statusBarBackground quickInput.background quickInputTitle.background "
      "menu.background notifications.background notificationCenterHeader.background "
-     "dropdown.background dropdown.listBackground input.background checkbox.background "
+     "dropdown.background dropdown.listBackground  checkbox.background "
      "debugToolBar.background debugExceptionWidget.background peekViewTitle.background "
-     "breadcrumbPicker.background inlineChat.background inlineChatInput.background "
+     "breadcrumbPicker.background inlineChat.background "
      "editorActionList.background keybindingLabel.background keybindingTable.headerBackground "
-     "settings.dropdownBackground settings.checkboxBackground settings.textInputBackground "
-     "settings.numberInputBackground agentsChatInput.background "
+     "settings.dropdownBackground settings.checkboxBackground "
+     " "
      "agentFeedbackEditorWidget.background editorCommentsWidget.replyInputBackground "
-     "listFilterWidget.background chat.avatarBackground chat.requestBubbleBackground "
+     "listFilterWidget.background chat.avatarBackground "
      "radio.inactiveBackground commandCenter.activeBackground agentStatusIndicator.background "),
     ("surface_hover",
      "list.hoverBackground tab.hoverBackground tab.unfocusedHoverBackground "
@@ -50,7 +50,7 @@ WORKBENCH_COLORS = [
      "modernEditorTab.hoverActionBackground modernTab.hoverBackground "
      "modernActivityBarItem.hoverBackground welcomePage.tileHoverBackground "
      " inputOption.hoverBackground radio.inactiveHoverBackground "
-     " chat.requestBubbleHoverBackground "
+     " "
      "editorStickyScrollHover.background terminalStickyScrollHover.background "
      "notebook.cellStatusBarItemHoverBackground"),
     # Text
@@ -111,7 +111,7 @@ WORKBENCH_COLORS = [
      "titleBar.border editorGroup.border editorGroupHeader.tabsBorder editorGroupHeader.border "
      "tab.border tab.lastPinnedBorder sideBySideEditor.horizontalBorder "
      "sideBySideEditor.verticalBorder menu.separatorBackground pickerGroup.border "
-     "sideBarActivityBarTop.border sideBarStickyScroll.border panelStickyScroll.border "
+     " sideBarStickyScroll.border panelStickyScroll.border "
      "editorStickyScroll.border terminalStickyScroll.border terminal.border "
      "diffEditor.border editorOverviewRuler.border editorRuler.foreground textSeparator.foreground "
      "notifications.border settings.headerBorder settings.sashBorder profiles.sashBorder "
@@ -129,7 +129,7 @@ WORKBENCH_COLORS = [
      "notificationCenter.border notificationToast.border widget.border commandCenter.border "
      "settings.dropdownBorder settings.dropdownListBorder settings.checkboxBorder "
      "settings.textInputBorder settings.numberInputBorder searchEditor.textInputBorder "
-     "inlineChat.border inlineChatInput.border agentsChatInput.border debugToolBar.border "
+     "inlineChat.border   debugToolBar.border "
      "keybindingLabel.border keybindingLabel.bottomBorder panelInput.border "
      "agentFeedbackEditorWidget.border agentFeedbackInputWidget.border "
      "checkbox.selectBorder button.secondaryBorder extensionButton.border "
@@ -152,6 +152,15 @@ WORKBENCH_COLORS = [
      "widget.shadow scrollbar.shadow listFilterWidget.shadow inlineChat.shadow "
      "sideBarStickyScroll.shadow panelStickyScroll.shadow editorStickyScroll.shadow "
      "diffEditor.unchangedRegionShadow"),
+    # Chat panels. The Claude Code extension builds its chat from these colors
+    ("fjord_900|fjord_100",
+     "input.background inlineChatInput.background agentsChatInput.background "
+     "settings.textInputBackground settings.numberInputBackground "
+     "chat.requestBubbleBackground textPreformat.background"),
+    ("fjord_800|fjord_200", "chat.requestBubbleHoverBackground sideBarActivityBarTop.border"),
+    ("fjord_600|fjord_500", "inlineChatInput.border agentsChatInput.border"),
+    ("fjord_950|fjord_50", "textCodeBlock.background"),
+    ("fjord_300|fjord_700", "chat.slashCommandForeground"),
     # The main blue
     ("primary_solid",
      "button.background extensionButton.prominentBackground extensionButton.background "
@@ -196,7 +205,7 @@ WORKBENCH_COLORS = [
      "editorSuggestWidget.highlightForeground editorSuggestWidget.focusHighlightForeground "
      "editorHoverWidget.highlightForeground pickerGroup.foreground "
      "settings.modifiedItemIndicator notebook.selectedCellBorder notebook.cellInsertionIndicator "
-     "editorLightBulbAi.foreground chat.slashCommandForeground chat.thinkingShimmer "
+     "editorLightBulbAi.foreground chat.thinkingShimmer "
      "activityBar.dropBorder activityBarTop.dropBorder panel.dropBorder tab.dragAndDropBorder "
      "list.dropBetweenBackground editorGroup.dropIntoPromptBorder "
      "agentSessionSelectedBadge.border agentSessionSelectedUnfocusedBadge.border "
@@ -493,7 +502,6 @@ WORKBENCH_COLORS = [
      "terminalSymbolIcon.argumentForeground"),
     ("string_unquoted",
      "terminalSymbolIcon.optionValueForeground textPreformat.foreground"),
-    ("surface", "textPreformat.background"),
     ("comment", "terminalSymbolIcon.inlineSuggestionForeground debugConsole.sourceForeground"),
     ("anchor",
      "terminalSymbolIcon.branchForeground terminalSymbolIcon.tagForeground "
