@@ -865,10 +865,10 @@
     "testing.uncoveredGutterBackground": "#9f514e66",
     "textBlockQuote.background": "#0d141d",
     "textBlockQuote.border": "#456f9c",
-    "textCodeBlock.background": "#141c27",
+    "textCodeBlock.background": "#202b39",
     "textLink.activeForeground": "#8cb1dc",
     "textLink.foreground": "#8cb1dc",
-    "textPreformat.background": "#141c27",
+    "textPreformat.background": "#202b39",
     "textPreformat.border": "#202b39",
     "textPreformat.foreground": "#bcc3a4",
     "textSeparator.foreground": "#202b39",
@@ -1604,6 +1604,26 @@
       "settings": {
         "foreground": "#bcc3a4",
         "fontStyle": ""
+      }
+    },
+    {
+      "name": "Code fences",
+      "scope": [
+        "markup.fenced_code.block punctuation.definition.markdown"
+      ],
+      "settings": {
+        "foreground": "#babfc5",
+        "fontStyle": ""
+      }
+    },
+    {
+      "name": "Code fence languages",
+      "scope": [
+        "fenced_code.block.language"
+      ],
+      "settings": {
+        "foreground": "#8cb8b1",
+        "fontStyle": "italic"
       }
     },
     {

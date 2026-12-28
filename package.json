@@ -2,7 +2,7 @@
   "name": "valravn-theme",
   "displayName": "Valravn Theme",
   "description": "GrimDark dark and light themes built from the Nine Realms palette, tuned for Python, SQL, shell, Dockerfile, YAML, JSON and CSV.",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "publisher": "dreknar",
   "license": "MIT",
   "repository": {
@@ -90,6 +90,9 @@
           "source.dockerfile"
         ]
       }
+    ],
+    "markdown.previewStyles": [
+      "./styles/markdown_preview.css"
     ]
   }
 }

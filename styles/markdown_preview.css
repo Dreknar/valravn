@@ -1,0 +1,53 @@
+/* Built by scripts/build_theme.py. Code blocks in the Markdown preview */
+body[data-vscode-theme-id="Valravn Dark"] pre { border-color: transparent; }
+body[data-vscode-theme-id="Valravn Dark"] .hljs-comment, body[data-vscode-theme-id="Valravn Dark"] .hljs-quote { color: #a8afb7; background: none; font-weight: normal; font-style: italic; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Dark"] .hljs-doctag { color: #b5ad9e; background: none; font-weight: normal; font-style: italic; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Dark"] .hljs-keyword, body[data-vscode-theme-id="Valravn Dark"] .hljs-selector-tag { color: #8cb1dc; background: none; font-weight: bold; font-style: normal; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Dark"] .hljs-built_in, body[data-vscode-theme-id="Valravn Dark"] .hljs-builtin-name { color: #c3ab7c; background: none; font-weight: normal; font-style: italic; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Dark"] .hljs-title, body[data-vscode-theme-id="Valravn Dark"] .hljs-function { color: #c3ab7c; background: none; font-weight: normal; font-style: normal; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Dark"] .hljs-type, body[data-vscode-theme-id="Valravn Dark"] .hljs-class { color: #8cb8b1; background: none; font-weight: normal; font-style: normal; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Dark"] .hljs-name, body[data-vscode-theme-id="Valravn Dark"] .hljs-tag { color: #b6bddd; background: none; font-weight: normal; font-style: normal; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Dark"] .hljs-attribute, body[data-vscode-theme-id="Valravn Dark"] .hljs-selector-attr, body[data-vscode-theme-id="Valravn Dark"] .hljs-selector-class, body[data-vscode-theme-id="Valravn Dark"] .hljs-selector-id, body[data-vscode-theme-id="Valravn Dark"] .hljs-selector-pseudo { color: #c3ab7c; background: none; font-weight: normal; font-style: italic; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Dark"] .hljs-attr { color: #8cb1dc; background: none; font-weight: normal; font-style: normal; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Dark"] .hljs-subst, body[data-vscode-theme-id="Valravn Dark"] .hljs-formula { color: #dcdee0; background: none; font-weight: normal; font-style: normal; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Dark"] .hljs-params { color: #d2cfc9; background: none; font-weight: normal; font-style: italic; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Dark"] .hljs-variable, body[data-vscode-theme-id="Valravn Dark"] .hljs-template-variable { color: #a5c5d0; background: none; font-weight: normal; font-style: normal; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Dark"] .hljs-string, body[data-vscode-theme-id="Valravn Dark"] .hljs-meta-string { color: #abb388; background: none; font-weight: normal; font-style: normal; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Dark"] .hljs-regexp, body[data-vscode-theme-id="Valravn Dark"] .hljs-template-tag { color: #dcb5a3; background: none; font-weight: bold; font-style: normal; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Dark"] .hljs-number { color: #d19daf; background: none; font-weight: normal; font-style: normal; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Dark"] .hljs-literal, body[data-vscode-theme-id="Valravn Dark"] .hljs-symbol { color: #92b99b; background: none; font-weight: bold; font-style: italic; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Dark"] .hljs-meta, body[data-vscode-theme-id="Valravn Dark"] .hljs-meta-keyword { color: #cda67d; background: none; font-weight: normal; font-style: italic; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Dark"] .hljs-section { color: #8cb1dc; background: none; font-weight: bold; font-style: normal; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Dark"] .hljs-bullet, body[data-vscode-theme-id="Valravn Dark"] .hljs-operator { color: #89b6c6; background: none; font-weight: normal; font-style: normal; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Dark"] .hljs-code { color: #bcc3a4; background: none; font-weight: normal; font-style: normal; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Dark"] .hljs-link { color: #8cb1dc; background: none; font-weight: normal; font-style: normal; text-decoration: underline; }
+body[data-vscode-theme-id="Valravn Dark"] .hljs-emphasis { color: #dcdee0; background: none; font-weight: normal; font-style: italic; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Dark"] .hljs-strong { color: #dcdee0; background: none; font-weight: bold; font-style: normal; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Dark"] .hljs-addition { color: #92b99b; background: none; font-weight: normal; font-style: normal; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Dark"] .hljs-deletion { color: #e19892; background: none; font-weight: normal; font-style: normal; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Light"] pre { border-color: transparent; }
+body[data-vscode-theme-id="Valravn Light"] .hljs-comment, body[data-vscode-theme-id="Valravn Light"] .hljs-quote { color: #656d75; background: none; font-weight: normal; font-style: italic; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Light"] .hljs-doctag { color: #736b5b; background: none; font-weight: normal; font-style: italic; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Light"] .hljs-keyword, body[data-vscode-theme-id="Valravn Light"] .hljs-selector-tag { color: #456f9c; background: none; font-weight: bold; font-style: normal; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Light"] .hljs-built_in, body[data-vscode-theme-id="Valravn Light"] .hljs-builtin-name { color: #67501e; background: none; font-weight: normal; font-style: italic; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Light"] .hljs-title, body[data-vscode-theme-id="Valravn Light"] .hljs-function { color: #67501e; background: none; font-weight: normal; font-style: normal; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Light"] .hljs-type, body[data-vscode-theme-id="Valravn Light"] .hljs-class { color: #44776f; background: none; font-weight: normal; font-style: normal; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Light"] .hljs-name, body[data-vscode-theme-id="Valravn Light"] .hljs-tag { color: #49507b; background: none; font-weight: normal; font-style: normal; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Light"] .hljs-attribute, body[data-vscode-theme-id="Valravn Light"] .hljs-selector-attr, body[data-vscode-theme-id="Valravn Light"] .hljs-selector-class, body[data-vscode-theme-id="Valravn Light"] .hljs-selector-id, body[data-vscode-theme-id="Valravn Light"] .hljs-selector-pseudo { color: #67501e; background: none; font-weight: normal; font-style: italic; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Light"] .hljs-attr { color: #456f9c; background: none; font-weight: normal; font-style: normal; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Light"] .hljs-subst, body[data-vscode-theme-id="Valravn Light"] .hljs-formula { color: #000000; background: none; font-weight: normal; font-style: normal; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Light"] .hljs-params { color: #5a5345; background: none; font-weight: normal; font-style: italic; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Light"] .hljs-variable, body[data-vscode-theme-id="Valravn Light"] .hljs-template-variable { color: #1f4450; background: none; font-weight: normal; font-style: normal; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Light"] .hljs-string, body[data-vscode-theme-id="Valravn Light"] .hljs-meta-string { color: #697141; background: none; font-weight: normal; font-style: normal; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Light"] .hljs-regexp, body[data-vscode-theme-id="Valravn Light"] .hljs-template-tag { color: #77452c; background: none; font-weight: bold; font-style: normal; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Light"] .hljs-number { color: #90586d; background: none; font-weight: normal; font-style: normal; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Light"] .hljs-literal, body[data-vscode-theme-id="Valravn Light"] .hljs-symbol { color: #375e42; background: none; font-weight: bold; font-style: italic; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Light"] .hljs-meta, body[data-vscode-theme-id="Valravn Light"] .hljs-meta-keyword { color: #704b20; background: none; font-weight: normal; font-style: italic; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Light"] .hljs-section { color: #456f9c; background: none; font-weight: bold; font-style: normal; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Light"] .hljs-bullet, body[data-vscode-theme-id="Valravn Light"] .hljs-operator { color: #407486; background: none; font-weight: normal; font-style: normal; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Light"] .hljs-code { color: #51592e; background: none; font-weight: normal; font-style: normal; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Light"] .hljs-link { color: #456f9c; background: none; font-weight: normal; font-style: normal; text-decoration: underline; }
+body[data-vscode-theme-id="Valravn Light"] .hljs-emphasis { color: #000000; background: none; font-weight: normal; font-style: italic; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Light"] .hljs-strong { color: #000000; background: none; font-weight: bold; font-style: normal; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Light"] .hljs-addition { color: #375e42; background: none; font-weight: normal; font-style: normal; text-decoration: none; }
+body[data-vscode-theme-id="Valravn Light"] .hljs-deletion { color: #813c39; background: none; font-weight: normal; font-style: normal; text-decoration: none; }

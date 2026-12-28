@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.7.0 - Unreleased
+
+- Code blocks and inline code in the Markdown preview stand out with their own background instead of an outline.
+- Code in the Markdown preview uses the syntax colors of the theme.
+- In Markdown files, the code fences and the language name have their own colors.
+
 ## 1.6.0 - Unreleased
 
 - Backgrounds separate the areas instead of outlines: the editor, terminal and activity bar are one step lighter than the side bars, chat and title bars.

@@ -1,18 +1,18 @@
-"""Build both Valravn themes for VS Code from the Nine Realms palette and check them.
+"""Build both Valravn themes and the Markdown preview styles from the Nine Realms palette.
 
 Usage: python3 scripts/build_theme.py
 """
 import json
 from pathlib import Path
 
-from syntax_rules import SEMANTIC_RULES, STYLES, TOKEN_RULES
+from syntax_rules import PREVIEW_RULES, SEMANTIC_RULES, STYLES, TOKEN_RULES
 from workbench_colors import ROLES, WORKBENCH_COLORS
 
 ROOT = Path(__file__).resolve().parent.parent
 PALETTE = json.loads((ROOT / "scripts" / "nine_realms_palette.json").read_text())
 THEMES = ("dark", "light")
 MINIMUM_CONTRAST = 4.5
-TEXT_SURFACES = ("canvas", "frame", "highlight", "raised")
+TEXT_SURFACES = ("canvas", "frame", "highlight", "raised", "code_block")
 CHAT_PAIRS = (
     ("foreground", "input.background"),
     ("input.placeholderForeground", "input.background"),
@@ -95,6 +95,24 @@ def build_theme(theme):
     }
 
 
+def build_preview_styles():
+    """Return CSS for code blocks in the Markdown preview, limited to the Valravn themes."""
+    lines = ["/* Built by scripts/build_theme.py. Code blocks in the Markdown preview */"]
+    for theme in THEMES:
+        body = f'body[data-vscode-theme-id="Valravn {theme.title()}"]'
+        lines.append(f"{body} pre {{ border-color: transparent; }}")
+        for style, classes in PREVIEW_RULES:
+            selector = ", ".join(f"{body} .hljs-{name}" for name in classes.split())
+            font_style = STYLES[style][2].split()
+            weight = "bold" if "bold" in font_style else "normal"
+            slant = "italic" if "italic" in font_style else "normal"
+            line = "underline" if "underline" in font_style else "none"
+            lines.append(
+                f"{selector} {{ color: {resolve_color(style, theme)}; background: none; "
+                f"font-weight: {weight}; font-style: {slant}; text-decoration: {line}; }}")
+    return "\n".join(lines) + "\n"
+
+
 def get_luminance(color):
     channels = [int(color[index:index + 2], 16) / 255 for index in (1, 3, 5)]
     linear = [c / 12.92 if c <= 0.04045 else ((c + 0.055) / 1.055) ** 2.4 for c in channels]
@@ -134,6 +152,10 @@ def main():
         target = ROOT / "themes" / f"valravn_{theme}_color_theme.json"
         target.write_text(json.dumps(build_theme(theme), indent=2) + "\n")
         print(f"wrote {target.relative_to(ROOT)}, {checked_pairs} color pairs checked")
+    target = ROOT / "styles" / "markdown_preview.css"
+    target.parent.mkdir(exist_ok=True)
+    target.write_text(build_preview_styles())
+    print(f"wrote {target.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":
