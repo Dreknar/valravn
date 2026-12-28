@@ -17,6 +17,7 @@ ROLES = {
     "frame": ("niflheim_975", "niflheim_50"),
     "highlight": ("niflheim_900", "fjord_50"),
     "field": ("niflheim_950", "fjord_100"),
+    "code_block": ("niflheim_900", "fjord_50"),
     "raised": ("niflheim_900", "fjord_50"),
     "hover": ("niflheim_900", "fjord_100"),
     "hover_strong": ("niflheim_700", "fjord_200"),
@@ -206,11 +207,11 @@ WORKBENCH_COLORS = [
     # Chat panels. The Claude Code extension builds its chat from these colors
     ("field",
      "input.background inlineChatInput.background agentsChatInput.background "
-     "settings.textInputBackground settings.numberInputBackground chat.requestBubbleBackground "
-     "textPreformat.background"),
+     "settings.textInputBackground settings.numberInputBackground chat.requestBubbleBackground"),
     ("fjord_800|fjord_200", "chat.requestBubbleHoverBackground sideBarActivityBarTop.border"),
     ("fjord_600|fjord_500", "inlineChatInput.border agentsChatInput.border"),
-    ("canvas", "textCodeBlock.background"),
+    # Code blocks in the Markdown preview, tooltips and chats
+    ("code_block", "textCodeBlock.background textPreformat.background"),
     ("fjord_300|fjord_700", "chat.slashCommandForeground"),
     # The main blue
     ("primary_solid",

@@ -16,6 +16,7 @@ In Danish ballads, a valravn is a supernatural raven, a knight under a curse. Th
 - **A color for every data type:** `1`, `1.0`, `"1.0"` and `True` all look different.
 - **Constants stand out:** `MAX_RETRIES` and `max_retries` have different colors in Python, shell and Dockerfile.
 - **Font styles with a meaning:** bold keywords and definitions, italic arguments, bold italic modifiers, underlined links, struck-through deprecated code.
+- **Markdown code blocks:** the preview shows them on their own background, in the syntax colors of the theme.
 - **Semantic highlighting** rules for Pylance and other language servers.
 - **Claude Code chat:** the background, messages, prompt field, code blocks and tool cards of the [Claude Code](https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code) extension follow the palette, in both the classic and the new look.
 - **Readable:** every syntax color has a contrast of at least 4.5:1 on the editor, the sidebar and the active line.

@@ -27,8 +27,8 @@ jobs:
 
       - name: Check that the committed themes are up to date
         run: |
-          if ! git diff --exit-code -- themes; then
-            echo "::error::Run python3 scripts/build_theme.py and commit the themes directory."
+          if ! git diff --exit-code -- themes styles; then
+            echo "::error::Run python3 scripts/build_theme.py and commit the themes and styles directories."
             exit 1
           fi
 
